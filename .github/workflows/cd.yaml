@@ -53,7 +53,7 @@ jobs:
         id: bake-infra
 
       - name: Log in to Azure
-        uses: azure/login@v3.1.0
+        uses: azure/login@v3.1.1
         with:
           creds: '${{ secrets.AKS_INFRA_FINT_GITHUB }}'
 
